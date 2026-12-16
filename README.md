@@ -14,4 +14,4 @@ I specialize in designing and scaling production-grade conversational AI systems
 ---
 
 ### 📫 How to Reach Me
-* **Work Email:** `a.alsalmi@fintechsys.com` *(or `allailhawa@gmail.com`)*
+* **Work Email:** *`allailhawa@gmail.com`*
