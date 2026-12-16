@@ -1,6 +1,6 @@
 # Hi there, I'm Abdulmalek (@AbdulmalekAI) 👋
 
-**AI & LLMOps Engineer** | **Conversational AI Architect** | **Full-Stack Developer**
+**AI & LLM Engineer** | **Conversational AI Architect** | **Backend Developer**
 
 I specialize in designing and scaling production-grade conversational AI systems, multi-agent Retrieval-Augmented Generation (RAG) pipelines, and domain-specific LLM fine-tuning—with a strong focus on Arabic NLP and financial entity extraction[cite: p13n-ltm].
 
